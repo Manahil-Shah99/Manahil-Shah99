@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi there, I'm Manahil! 👋
 
-<!--
-**Manahil-Shah99/Manahil-Shah99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Beginner Developer | Python & JavaScript
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a beginner developer passionate about coding, technology, and building creative projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- 🌱 Learning and improving my programming skills.
+- 🎓 Completed Python Beginner Course from Saylani.
+- 🎓 Completed JavaScript Beginner Course from Saylani.
+- 💡 Interested in web development and programming.
+- 🚀 Building projects and learning through practice.
+
+### 🛠️ My Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+
+### 📂 My Projects
+
+- Banking Website
+- JavaScript Projects
+- Python Practice Projects
+
+### 🎯 My Goals
+- Become a skilled developer.
+- Build useful real-world projects.
+- Collaborate with other developers.
+- Learn something new every day.
+
+### 🤝 Let's Connect
+
+I'm always interested in learning, sharing ideas, and receiving feedback on my projects.
+
+Thanks for visiting my profile! ⭐
